@@ -14,3 +14,5 @@ __pycache__/
 
 # Các file cấu hình cá nhân hoặc biến môi trường
 .env
+.gv
+.pdf
