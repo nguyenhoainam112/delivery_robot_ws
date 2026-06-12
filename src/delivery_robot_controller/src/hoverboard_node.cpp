@@ -85,7 +85,7 @@ public:
         last_time_ = this->now();
 
         // Timer gửi lệnh điều khiển (20Hz)
-        write_timer_ = this->create_wall_timer(50ms, std::bind(&HoverboardNode::sendControlCommand, this));
+        write_timer_ = this->create_wall_timer(20ms, std::bind(&HoverboardNode::sendControlCommand, this));
 
         // Luồng đọc Serial độc lập
         read_thread_ = std::thread(&HoverboardNode::readSerialLoop, this);

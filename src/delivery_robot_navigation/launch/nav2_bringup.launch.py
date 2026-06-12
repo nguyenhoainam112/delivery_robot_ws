@@ -11,10 +11,10 @@ def generate_launch_description():
     nav2_bringup_dir = get_package_share_directory('nav2_bringup')
     my_pkg_dir = get_package_share_directory('delivery_robot_navigation')
 
-  #  map_file = os.path.join(my_pkg_dir, 'maps', 'my_map3.yaml') 
+    #map_file = os.path.join(my_pkg_dir, 'maps', 'my_map3.yaml') 
     params_file = os.path.join(my_pkg_dir, 'config', 'nav2_params.yaml')
-   # DeclareLaunchArgument('map', default_value=map_file, description='Full path to map yaml file')
-   # map_yaml = LaunchConfiguration('map', default=map_file)
+    #DeclareLaunchArgument('map', default_value=map_file, description='Full path to map yaml file')
+    #map_yaml = LaunchConfiguration('map', default=map_file)
     return LaunchDescription([
         IncludeLaunchDescription(
             PythonLaunchDescriptionSource(
